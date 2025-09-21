@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 100 100">
+<!-- Rectángulo contenedor con línea punteada -->
+<rect x="10" y="10" width="80" height="90" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-dasharray="8,4"/>
+
+  <!-- Cruz negra ancha -->
+  <!-- Vertical -->
+  <rect x="45" y="30" width="10" height="60" fill="#000000"/>
+  <!-- Horizontal -->
+  <rect x="30" y="45" width="40" height="10" fill="#000000"/>
+</svg>

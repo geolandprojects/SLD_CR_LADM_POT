@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="40" height="40">
+  <!-- Fondo negro -->
+  <rect x="10" y="10" width="80" height="80" fill="black"/>
+
+  <!-- Hombro y redondeado -->
+  <rect x="46" y="45" width="20" height="8" rx="6" ry="6" fill="white"/>
+  
+    <!-- Torso más delgado y redondeado -->
+  <rect x="40" y="45" width="20" height="30" rx="6" ry="6" fill="white"/>
+
+  <!-- Cabeza centrada encima del torso -->
+  <circle cx="52" cy="33" r="10" fill="white"/>
+
+  <!-- Brazo derecho pegado al cuerpo (ahora lado contrario) -->
+  <rect x="61" y="46" width="5" height="20" rx="2.5" ry="2.5" fill="white"/>
+
+
+  <!-- Hombro y redondeado prueba brazo-->
+  <rect x="24" y="52" width="20" height="5" rx="2.5" ry="2.5" fill="white"/>
+  
+  
+  <!-- Vaso vertical en la mano izquierda -->
+  <rect x="24" y="35" width="6" height="16" rx="2" ry="2" fill="white"/>
+</svg>
+
+

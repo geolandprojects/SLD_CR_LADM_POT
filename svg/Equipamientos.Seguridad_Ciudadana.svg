@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 100 100">
+  <!-- Cuadro negro con borde blanco -->
+  <rect x="15" y="23" width="70" height="70" fill="#000000" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Cuadro blanco entre llave y maletín -->
+  <rect x="25" y="45" width="50" height="40" fill="none" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Llave blanca más grande -->
+  <circle cx="40" cy="35" r="5" fill="#ffffff"/> <!-- cabeza de la llave -->
+  <rect x="40" y="35" width="26" height="2.5" fill="#ffffff"/> <!-- cuerpo -->
+  <rect x="64" y="35" width="2.5" height="5" fill="#ffffff"/> <!-- diente -->
+  <circle cx="40" cy="35" r="2" fill="#000000"/> <!-- centro cabeza de la llave -->
+
+  <!-- Maletín blanco -->
+  <rect x="30" y="55" width="40" height="25" fill="#ffffff" stroke="#ffffff" stroke-width="2"/>
+  <rect x="42" y="50" width="15" height="3" fill="#ffffff"/> <!-- asa -->
+</svg>

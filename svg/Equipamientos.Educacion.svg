@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 100 100">
+
+  <!-- Palo de la bandera -->
+  <rect x="35" y="30" width="3" height="40" fill="#000000"/>
+
+  <!-- Bandera ondeando -->
+  <path d="M38 30 Q55 35 38 40 Q55 45 38 50" fill="#000000" stroke="#000000" stroke-width="1"/>
+
+  <!-- Base del mástil -->
+  <rect x="33" y="70" width="7" height="5" fill="#000000"/>
+</svg>
